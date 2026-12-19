@@ -1,0 +1,62 @@
+{
+  "title": "Merry Christmas",
+  "to": "曾经相伴的你",
+  "from": "付先生",
+  "message": "圣诞快乐。\n愿你往后的日子，平安顺遂，常被温柔以待。\n愿你心里常有欢喜，想去的地方都能抵达。\n谢谢你曾陪我走过一段路，\n真心祝你以后幸福、开心。",
+  "date": "2026.12.25",
+  "theme": "classic",
+  "photos": [
+    {
+      "src": "photos/001.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/002.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/003.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/004.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/005.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/006.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/007.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/008.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/009.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/010.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/011.jpg",
+      "caption": ""
+    },
+    {
+      "src": "photos/012.jpg",
+      "caption": ""
+    }
+  ],
+  "music": "music/bgm.mp3",
+  "cover": "",
+  "mini": "mini/santa.jpg",
+  "minis": []
+}
